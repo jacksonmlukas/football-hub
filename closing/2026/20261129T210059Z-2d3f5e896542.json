@@ -1,0 +1,32 @@
+{
+ "captured_at": "2026-11-29T21:00:59.065873+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_12_NE_LAC",
+   "home_win_prob": 0.3765281173594133,
+   "kickoff": "2026-11-29T21:05:00+00:00",
+   "lead_minutes": 4.015568783333333
+  },
+  {
+   "books": 9,
+   "game_id": "2026_12_SEA_SF",
+   "home_win_prob": 0.4855643044619423,
+   "kickoff": "2026-11-29T21:25:00+00:00",
+   "lead_minutes": 24.015568783333332
+  },
+  {
+   "books": 9,
+   "game_id": "2026_12_WAS_ARI",
+   "home_win_prob": 0.27536231884057966,
+   "kickoff": "2026-11-29T21:25:00+00:00",
+   "lead_minutes": 24.015568783333332
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "2d3f5e896542321e0bbb3d53b38defa8aedc2975746fa69e4489136ca57212aa",
+ "remaining": 338,
+ "snapshot_id": "20261129T210059Z-2d3f5e896542",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 9
+}
