@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-11-30T00:51:53.631319+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_12_LV_CLE",
+   "home_win_prob": 0.7049891540130152,
+   "kickoff": "2026-11-30T01:20:00+00:00",
+   "lead_minutes": 28.106144683333333
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "0e0460818a3cc413e75f60cbb597febd5ad5531316258f7feab0bae5504da31a",
+ "remaining": 331,
+ "snapshot_id": "20261130T005153Z-0e0460818a3c",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 15
+}
