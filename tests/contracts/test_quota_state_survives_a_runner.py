@@ -176,7 +176,7 @@ ODDS_PREFIX = "state/odds/"
 STREAM_JOURNAL_PREFIX = "state/stream_journal/"
 STREAM_JOURNAL_FILE_CAP = 32768
 # `state/waiver_journal/<season>/wk<NN>.json`, one week's waiver picks (12 of them, derived
-# values over our own projections, no third party's response) with, once the week is scored, each
+# values over ESPN's projections, no third party's response stored) with, once the week is scored, each
 # pick's `outcome` filled in. Measured 2026-11-11: weeks 8-10 unscored 2.5-3.6 KB; week 7 scored
 # 4,926 bytes (3,103 before scoring filled 4 outcomes), which is why a scored week is larger and
 # why a counter's 4,096 cap tripped on it. 16,384 is ~3.3x the scored file.
