@@ -32,6 +32,10 @@ What this repo has spent against two metered third-party accounts:
   slate supersedes Wednesday's. Offline or without the cookie the CLI writes nothing and exits 0,
   leaving the last-good file; `check_league_capture` refuses a malformed capture the same way.
   Scoring a Move from it is #501. The roster rows carry player names.
+- `waiver_journal/<season>/wk<NN>.json` — one week's waiver picks (12), written by
+  `hub.season.waiver.record`, one file per week. The `outcome` of each pick is filled in when the
+  week is scored, which is why a scored week is larger (~4.9 KB against ~3 KB). Our own output:
+  derived values, no third party's response.
 - `cfbd-quota.json` — CFBD calls made, by billing month, against the 1,000-a-month free tier.
 - `gate-width.json` — **an append-only ledger, since #362 (S5)**, of every season-clustered
   interval width a backtest gate has produced. `hub.ledger.Ledger.record` (`experiment.

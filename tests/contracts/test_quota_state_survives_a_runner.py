@@ -175,6 +175,20 @@ ODDS_PREFIX = "state/odds/"
 # is 1.8x the measured file, which a later gate settling the ranks in place could still fill.
 STREAM_JOURNAL_PREFIX = "state/stream_journal/"
 STREAM_JOURNAL_FILE_CAP = 32768
+# `state/waiver_journal/<season>/wk<NN>.json`, one week's waiver picks (12 of them, derived
+# values over ESPN's projections, no third party's response stored) with, once the week is scored, each
+# pick's `outcome` filled in. Measured 2026-11-11: weeks 8-10 unscored 2.5-3.6 KB; week 7 scored
+# 4,926 bytes (3,103 before scoring filled 4 outcomes), which is why a scored week is larger and
+# why a counter's 4,096 cap tripped on it. 16,384 is ~3.3x the scored file.
+WAIVER_JOURNAL_PREFIX = "state/waiver_journal/"
+WAIVER_JOURNAL_FILE_CAP = 16384
+# #545: `state/league/<season>/wk<NN>.json`, the weekly capture of the user's own ESPN league:
+# rosters, standings, schedule and a copy of the free-agent pool, written once a week and
+# overwritten in-week. Measured 2026-12-01 (`len(json.dumps(body))`) at ~219 KB for week 10, about
+# 164 KB of it the free-agent pool copy. 393,216 (384 KiB) is ~1.8x that, so a longer pool or a
+# fuller league still passes, while a cached multi-endpoint ESPN dump would not stay small.
+LEAGUE_PREFIX = "state/league/"
+LEAGUE_FILE_CAP = 393216
 # A contract that fails at the cap tells you after the fact. These fail at this share of it, so
 # the decision (roll the ledger by season, prune the sets no row names) is made while the file
 # still works.
@@ -197,7 +211,16 @@ def test_the_state_directory_carries_no_third_party_payload():
     `<season>/lineup/wk<NN>/lineup-*.json`, the same page taken after Thursday's games for
     setting Sunday's lineup only. Both are one page's rows under `CAPTURE_CAP`. That source's terms have **not** been checked the
     way The Odds API's were; the repo is private, and `state/README.md` says to re-examine this
-    directory first if it is ever made public."""
+    directory first if it is ever made public.
+
+    A third (#545): `state/league/` holds one week's capture of the user's own private ESPN
+    league -- one League load a week, overwritten in-week -- its rosters, standings, schedule and
+    a copy of the free-agent pool, under `LEAGUE_FILE_CAP`. The repo is private; if it is ever
+    made public, re-examine this directory with `consensus/` first.
+
+    Mutation (observed 2026-12-01): without `LEAGUE_PREFIX` in the selection below, the real
+    `state/league/2026/wk10.json` falls through to the 4,096-byte counter cap and this test is
+    red, as scheduled CI was from 2026-11-11."""
     tracked = subprocess.run(["git", "-C", str(ROOT), "ls-files", "state"],
                              capture_output=True, text=True).stdout.split()
     assert tracked, "state/ is not tracked, so a runner still starts with no record"
@@ -211,13 +234,18 @@ def test_the_state_directory_carries_no_third_party_payload():
         capture = f.startswith(CAPTURE_PREFIX)
         snapshot = f.startswith(ODDS_PREFIX)
         journal = f.startswith(STREAM_JOURNAL_PREFIX)
+        league = f.startswith(LEAGUE_PREFIX)
+        waiver = f.startswith(WAIVER_JOURNAL_PREFIX)
         cap = (INPUTS_FILE_CAP if stored_set else CAPTURE_CAP if capture
                else ODDS_FILE_CAP if snapshot else STREAM_JOURNAL_FILE_CAP if journal
+               else LEAGUE_FILE_CAP if league else WAIVER_JOURNAL_FILE_CAP if waiver
                else LEDGER_CAPS.get(f, 4096))
         what = ("a stored input set" if stored_set
                 else "one week's captured page" if capture
                 else "one odds snapshot (a spread record per game)" if snapshot
                 else "one week's streaming ranking (32 teams, two lists)" if journal
+                else "one week's league capture" if league
+                else "one week's waiver journal (12 picks and their outcome)" if waiver
                 else "an append-only ledger's budget" if f in LEDGER_CAPS else "a counter")
         assert len(json.dumps(body)) < cap, f"{f} is over {cap} bytes, too large for {what}"
 
@@ -235,6 +263,31 @@ def test_the_lineup_capture_is_filed_under_the_capture_cap():
     assert path.relative_to(ROOT).as_posix() == (
         "state/consensus/2026/lineup/wk08/lineup-20261023T150000.json")
     assert consensus.ROOT.relative_to(consensus.ROOT.parents[1]).as_posix() + "/" == CAPTURE_PREFIX
+
+
+def test_the_league_capture_is_filed_under_the_league_cap():
+    """`hub.fetch.league` writes `<STATE_LEAGUE>/<season>/wk<NN>.json`; that root is inside the
+    prefix the league cap is applied by, so a capture there is held to a league's size and not
+    let through as a 4,096-byte counter.
+
+    Mutation (observed): `LEAGUE_PREFIX = "state/leagues/"` is red."""
+    from hub.fetch import league
+    assert league.STATE_LEAGUE.relative_to(ROOT).as_posix() + "/" == LEAGUE_PREFIX
+    path = league.STATE_LEAGUE / "2026" / "wk10.json"
+    assert path.relative_to(ROOT).as_posix().startswith(LEAGUE_PREFIX)
+
+
+def test_the_waiver_journal_is_filed_under_the_waiver_journal_cap():
+    """`hub.season.waiver.journal_path` files under the prefix the waiver journal cap is applied
+    by, so a scored week (its `outcome` filled in, ~4.9 KB) is held to that cap and not to a
+    4,096-byte counter's.
+
+    Mutation (observed): `WAIVER_JOURNAL_PREFIX = "state/waiver/"` is red."""
+    from hub.season import waiver
+    assert waiver.ROOT.relative_to(ROOT).as_posix() + "/" == WAIVER_JOURNAL_PREFIX
+    path = waiver.journal_path(2026, 7)
+    assert path.relative_to(ROOT).as_posix() == "state/waiver_journal/2026/wk07.json"
+    assert path.relative_to(ROOT).as_posix().startswith(WAIVER_JOURNAL_PREFIX)
 
 
 def test_the_odds_snapshot_cap_holds_a_full_slate_and_not_a_cached_payload():
