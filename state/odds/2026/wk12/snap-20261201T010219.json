@@ -1,0 +1,21 @@
+{
+ "captured_at": "2026-12-01T01:02:19.633402",
+ "rows": [
+  {
+   "captured_at": "2026-12-01T01:02:19.633402",
+   "close_spread": 3.5,
+   "close_total": 43.5,
+   "game_id": "2026_12_CAR_TB",
+   "ml_away_price": 163.0,
+   "ml_home_price": -190.0,
+   "ml_home_prob": 0.6327719387109029,
+   "polls_unmoved": 1,
+   "spread_price": -105.0,
+   "spread_price_away": -115.0,
+   "total_price": -115.00000000000001,
+   "unmoved_since": "2026-12-01T01:02:19.633402"
+  }
+ ],
+ "season": 2026,
+ "week": 12
+}
