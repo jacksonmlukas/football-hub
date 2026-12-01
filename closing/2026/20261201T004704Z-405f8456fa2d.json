@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-01T00:47:04.753368+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_12_CAR_TB",
+   "home_win_prob": 0.62953995157385,
+   "kickoff": "2026-12-01T01:15:00+00:00",
+   "lead_minutes": 27.9207772
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "405f8456fa2d1c40e3bb9318dd9b9486f6e7d8fdef7d1870a5fcf9bce52aa50d",
+ "remaining": 499,
+ "snapshot_id": "20261201T004704Z-405f8456fa2d",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 14
+}
