@@ -1454,5 +1454,33 @@
   "bytes": 10669,
   "path": "2026/w14/2026-12-02T0130Z.parquet",
   "new_content": true
+ },
+ {
+  "deadline": "2026-12-04T0130Z",
+  "deadline_name": "evening",
+  "captured_at": "2026-12-04T02:18:30+00:00",
+  "season": 2026,
+  "kind": "article",
+  "url": "https://bigten.org/fb/availability-reports/",
+  "label": "2026 Big Ten Football Availability Reports",
+  "report_updated_at": null,
+  "sha256": "a7de1b4e2fba9d11748e07ff4f53520221759159db4088a426edb3ff859c7126",
+  "bytes": 264,
+  "path": "availability/2026/article/a7de1b4e2fba9d11.json",
+  "new_content": false
+ },
+ {
+  "deadline": "2026-12-04T0130Z",
+  "deadline_name": "evening",
+  "captured_at": "2026-12-04T02:18:30+00:00",
+  "season": 2026,
+  "kind": "lines",
+  "url": "cfbd:/lines?year=2026&week=14",
+  "label": null,
+  "report_updated_at": null,
+  "sha256": "2026d0cc8f49b4cde6e021074bb2d7cd92965a59a28cf752d7a358b5ea21778f",
+  "bytes": 10640,
+  "path": "2026/w14/2026-12-04T0130Z.parquet",
+  "new_content": true
  }
 ]
