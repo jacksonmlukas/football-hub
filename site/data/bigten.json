@@ -1,7 +1,7 @@
 {
   "name": "bigten",
   "source": "hub.fetch.bigten",
-  "generated_at": "2026-12-04T02:18:31+00:00",
+  "generated_at": "2026-12-04T13:35:28+00:00",
   "shape": "summary",
   "season": 2026,
   "week": 14,
@@ -28,7 +28,7 @@
   },
   "lines": {
     "rows": 19,
-    "captured_at": "2026-12-04T02:18:31+00:00",
+    "captured_at": "2026-12-04T13:35:27+00:00",
     "why": null
   },
   "missed": {
@@ -56,10 +56,10 @@
       "2026-12-03T0130Z"
     ]
   },
-  "archive_rows": 106,
+  "archive_rows": 108,
   "quota": {
     "month": "2026-12",
-    "used": 2,
+    "used": 3,
     "limit": 1000
   }
 }
