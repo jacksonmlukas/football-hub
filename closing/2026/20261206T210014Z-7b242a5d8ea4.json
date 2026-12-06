@@ -1,0 +1,39 @@
+{
+ "captured_at": "2026-12-06T21:00:14.912163+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_13_BUF_NE",
+   "home_win_prob": 0.223826714801444,
+   "kickoff": "2026-12-06T21:25:00+00:00",
+   "lead_minutes": 24.75146395
+  },
+  {
+   "books": 9,
+   "game_id": "2026_13_CAR_MIN",
+   "home_win_prob": 0.7246376811594202,
+   "kickoff": "2026-12-06T21:25:00+00:00",
+   "lead_minutes": 24.75146395
+  },
+  {
+   "books": 9,
+   "game_id": "2026_13_MIA_DEN",
+   "home_win_prob": 0.9157303370786517,
+   "kickoff": "2026-12-06T21:05:00+00:00",
+   "lead_minutes": 4.75146395
+  },
+  {
+   "books": 9,
+   "game_id": "2026_13_PHI_ARI",
+   "home_win_prob": 0.34579439252336447,
+   "kickoff": "2026-12-06T21:05:00+00:00",
+   "lead_minutes": 4.75146395
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "7b242a5d8ea481a75dba11dbe7da812a43eed1b00c56e2e84c6258db5d937fcb",
+ "remaining": 476,
+ "snapshot_id": "20261206T210014Z-7b242a5d8ea4",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 9
+}

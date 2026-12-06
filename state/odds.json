@@ -1,7 +1,7 @@
 {
-  "remaining": 480,
-  "checked_at": "2026-12-06T14:40:21.251537",
-  "last_cost": 11,
-  "declared_cost": 2,
-  "asked_for": "study:forecast:h2h,spreads"
+  "remaining": 476,
+  "checked_at": "2026-12-06T21:00:14.912163",
+  "last_cost": 4,
+  "declared_cost": 1,
+  "asked_for": "study:closing:h2h"
 }
