@@ -1,13 +1,13 @@
 {
   "name": "bigten",
   "source": "hub.fetch.bigten",
-  "generated_at": "2026-12-05T22:08:46+00:00",
+  "generated_at": "2026-12-06T02:03:43+00:00",
   "shape": "summary",
   "season": 2026,
   "week": 14,
   "deadline": {
-    "id": "2026-12-05T2100Z",
-    "name": "gameday-late"
+    "id": "2026-12-06T0130Z",
+    "name": "evening"
   },
   "fetched": true,
   "stale": true,
@@ -28,7 +28,7 @@
   },
   "lines": {
     "rows": 19,
-    "captured_at": "2026-12-05T22:08:46+00:00",
+    "captured_at": "2026-12-06T02:03:43+00:00",
     "why": null
   },
   "missed": {
@@ -56,10 +56,10 @@
       "2026-12-05T1500Z"
     ]
   },
-  "archive_rows": 112,
+  "archive_rows": 114,
   "quota": {
     "month": "2026-12",
-    "used": 5,
+    "used": 6,
     "limit": 1000
   }
 }
