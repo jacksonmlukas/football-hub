@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-07T00:51:48.057515+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_13_HOU_PIT",
+   "home_win_prob": 0.4573643410852713,
+   "kickoff": "2026-12-07T01:20:00+00:00",
+   "lead_minutes": 28.199041416666667
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "a032e64cb05d5e534104c6faa8bae92382e5370f6e9dd783e6c0967b8277f9da",
+ "remaining": 472,
+ "snapshot_id": "20261207T005148Z-a032e64cb05d",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 16
+}
