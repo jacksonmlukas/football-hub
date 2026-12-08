@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-08T00:47:33.947116+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_13_DAL_SEA",
+   "home_win_prob": 0.695364238410596,
+   "kickoff": "2026-12-08T01:15:00+00:00",
+   "lead_minutes": 27.43421473333333
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "5ee4cd4342f1b3625a7fc0927ca302d0c8d7b731e4b3383f1fdaa4dd158cacd4",
+ "remaining": 463,
+ "snapshot_id": "20261208T004733Z-5ee4cd4342f1",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 15
+}
