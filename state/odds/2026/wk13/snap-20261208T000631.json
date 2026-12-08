@@ -1,0 +1,21 @@
+{
+ "captured_at": "2026-12-08T00:06:31.566247",
+ "rows": [
+  {
+   "captured_at": "2026-12-08T00:06:31.566247",
+   "close_spread": 6.0,
+   "close_total": 51.0,
+   "game_id": "2026_13_DAL_SEA",
+   "ml_away_price": 219.0,
+   "ml_home_price": -265.0,
+   "ml_home_prob": 0.6984343371751972,
+   "polls_unmoved": 1,
+   "spread_price": -109.99999999999999,
+   "spread_price_away": -108.0,
+   "total_price": -109.99999999999999,
+   "unmoved_since": "2026-12-08T00:06:31.566247"
+  }
+ ],
+ "season": 2026,
+ "week": 13
+}
