@@ -1,12 +1,12 @@
 {
   "name": "bigten",
   "source": "hub.fetch.bigten",
-  "generated_at": "2026-12-10T15:42:03+00:00",
+  "generated_at": "2026-12-11T16:54:26+00:00",
   "shape": "summary",
   "season": 2026,
   "week": 15,
   "deadline": {
-    "id": "2026-12-10T0130Z",
+    "id": "2026-12-11T0130Z",
     "name": "evening"
   },
   "fetched": true,
@@ -28,7 +28,7 @@
   },
   "lines": {
     "rows": 5,
-    "captured_at": "2026-12-10T15:42:02+00:00",
+    "captured_at": "2026-12-11T16:54:26+00:00",
     "why": null
   },
   "missed": {
@@ -56,10 +56,10 @@
       "2026-12-05T1500Z"
     ]
   },
-  "archive_rows": 120,
+  "archive_rows": 122,
   "quota": {
     "month": "2026-12",
-    "used": 9,
+    "used": 10,
     "limit": 1000
   }
 }
