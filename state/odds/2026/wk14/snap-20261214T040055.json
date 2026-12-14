@@ -1,0 +1,35 @@
+{
+ "captured_at": "2026-12-14T04:00:55.368524",
+ "rows": [
+  {
+   "captured_at": "2026-12-14T04:00:55.368524",
+   "close_spread": 3.25,
+   "close_total": 70.5,
+   "game_id": "2026_14_BUF_GB",
+   "ml_away_price": 175.5,
+   "ml_home_price": -232.47,
+   "ml_home_prob": 0.6582786266194156,
+   "polls_unmoved": 1,
+   "spread_price": -113.04347826086956,
+   "spread_price_away": -119.38,
+   "total_price": -120.99173553719007,
+   "unmoved_since": "2026-12-14T04:00:55.368524"
+  },
+  {
+   "captured_at": "2026-12-14T04:00:55.368524",
+   "close_spread": 6.5,
+   "close_total": 37.5,
+   "game_id": "2026_14_PIT_JAX",
+   "ml_away_price": 237.0,
+   "ml_home_price": -290.0,
+   "ml_home_prob": 0.7147663277993125,
+   "polls_unmoved": 1,
+   "spread_price": -109.99999999999999,
+   "spread_price_away": -110.0,
+   "total_price": -109.99999999999999,
+   "unmoved_since": "2026-12-14T04:00:55.368524"
+  }
+ ],
+ "season": 2026,
+ "week": 14
+}
