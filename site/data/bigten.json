@@ -1,40 +1,35 @@
 {
   "name": "bigten",
   "source": "hub.fetch.bigten",
-  "generated_at": "2026-12-13T14:45:26+00:00",
+  "generated_at": "2026-12-16T12:50:42+00:00",
   "shape": "summary",
   "season": 2026,
-  "week": 15,
+  "week": null,
   "deadline": {
-    "id": "2026-12-13T0130Z",
-    "name": "evening"
+    "id": null,
+    "name": null
   },
-  "fetched": true,
+  "fetched": false,
   "stale": true,
-  "reason": "the page parsed but linked no report documents; nothing was archived from it (2 links skipped: off-host)",
+  "reason": "nothing was captured: week 16 counted from 2026-09-01 is past the 15-week regular season, and the postseason is a seasonType rather than a week number",
   "documents": {
-    "seen": 1,
+    "seen": 0,
     "new": 0,
     "reports": 0
   },
   "skipped": {
-    "count": 2,
-    "by_reason": {
-      "off-host": 2
-    },
-    "hosts": [
-      "app.hdintelligence.com"
-    ]
+    "count": 0,
+    "by_reason": {},
+    "hosts": []
   },
   "lines": {
-    "rows": 5,
-    "captured_at": "2026-12-13T14:45:26+00:00",
-    "why": null
+    "rows": null,
+    "captured_at": null,
+    "why": "nothing was captured: week 16 counted from 2026-09-01 is past the 15-week regular season, and the postseason is a seasonType rather than a week number"
   },
   "missed": {
-    "count": 25,
+    "count": 26,
     "deadlines": [
-      "2026-09-20T0130Z",
       "2026-09-23T0130Z",
       "2026-09-24T0130Z",
       "2026-09-25T0130Z",
@@ -53,7 +48,8 @@
       "2026-12-03T0130Z",
       "2026-12-05T1500Z",
       "2026-12-12T0130Z",
-      "2026-12-12T2100Z"
+      "2026-12-12T2100Z",
+      "2026-12-16T0130Z"
     ]
   },
   "archive_rows": 130,
