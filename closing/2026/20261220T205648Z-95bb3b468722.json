@@ -1,0 +1,32 @@
+{
+ "captured_at": "2026-12-20T20:56:48.589250+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_15_DAL_LA",
+   "home_win_prob": 0.6470588235294118,
+   "kickoff": "2026-12-20T21:25:00+00:00",
+   "lead_minutes": 28.190179166666667
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_DEN_LV",
+   "home_win_prob": 0.279749478079332,
+   "kickoff": "2026-12-20T21:25:00+00:00",
+   "lead_minutes": 28.190179166666667
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_NYJ_ARI",
+   "home_win_prob": 0.3436754176610979,
+   "kickoff": "2026-12-20T21:05:00+00:00",
+   "lead_minutes": 8.190179166666667
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "95bb3b468722257236f9a58bcfebd54c2a144c7da167852e0c162f1e059742cb",
+ "remaining": 404,
+ "snapshot_id": "20261220T205648Z-95bb3b468722",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 10
+}
