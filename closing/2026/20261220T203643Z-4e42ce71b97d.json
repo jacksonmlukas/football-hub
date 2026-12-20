@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-20T20:36:43.841095+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_15_NYJ_ARI",
+   "home_win_prob": 0.3436754176610979,
+   "kickoff": "2026-12-20T21:05:00+00:00",
+   "lead_minutes": 28.269315083333332
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "4e42ce71b97d9ba6c5d25299aa2da37a7bbb67a29d8024d2a4554b401c3de162",
+ "remaining": 408,
+ "snapshot_id": "20261220T203643Z-4e42ce71b97d",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 12
+}
