@@ -1,0 +1,67 @@
+{
+ "captured_at": "2026-12-20T17:33:17.766684+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_15_ATL_WAS",
+   "home_win_prob": 0.7049891540130152,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_BAL_PIT",
+   "home_win_prob": 0.5710659898477157,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_CIN_CAR",
+   "home_win_prob": 0.354066985645933,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_CLE_NYG",
+   "home_win_prob": 0.5626598465473145,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_IND_TEN",
+   "home_win_prob": 0.5426356589147286,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_JAX_HOU",
+   "home_win_prob": 0.6525821596244131,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_MIA_GB",
+   "home_win_prob": 0.875,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  },
+  {
+   "books": 9,
+   "game_id": "2026_15_NO_TB",
+   "home_win_prob": 0.7172995780590716,
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "lead_minutes": 26.703888600000003
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "9f950954a33f4ec2656d9ac37800b55dfc161759412bd73cb3b9209295947688",
+ "remaining": 412,
+ "snapshot_id": "20261220T173317Z-9f950954a33f",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 21
+}
