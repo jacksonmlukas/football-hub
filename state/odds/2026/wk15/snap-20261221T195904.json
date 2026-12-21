@@ -1,0 +1,21 @@
+{
+ "captured_at": "2026-12-21T19:59:04.873374",
+ "rows": [
+  {
+   "captured_at": "2026-12-21T19:59:04.873374",
+   "close_spread": 10.5,
+   "close_total": 36.5,
+   "game_id": "2026_15_NE_KC",
+   "ml_away_price": 450.0,
+   "ml_home_price": -625.0,
+   "ml_home_prob": 0.8258258258258258,
+   "polls_unmoved": 8,
+   "spread_price": -109.99999999999999,
+   "spread_price_away": -110.0,
+   "total_price": -109.99999999999999,
+   "unmoved_since": "2026-12-15T08:04:27.671005"
+  }
+ ],
+ "season": 2026,
+ "week": 15
+}
