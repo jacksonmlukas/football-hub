@@ -2,90 +2,93 @@
  "contestants": [
   {
    "abs_gap": {
-    "estimate": 0.185247,
-    "games": 71,
-    "hi": 0.221607,
-    "lo": 0.148888,
-    "weeks": 5
+    "estimate": 0.185645,
+    "games": 85,
+    "hi": 0.21315,
+    "lo": 0.15814,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": 0.047912,
-    "games": 71,
-    "hi": 0.072736,
-    "lo": 0.023088,
-    "weeks": 5
+    "estimate": 0.036179,
+    "games": 85,
+    "hi": 0.071702,
+    "lo": 0.000656,
+    "weeks": 6
    },
    "contestant": "coin_flip",
    "log_loss_diff": {
-    "estimate": 0.108634,
-    "games": 71,
-    "hi": 0.16659,
-    "lo": 0.050677,
-    "weeks": 5
+    "estimate": 0.081916,
+    "games": 85,
+    "hi": 0.16338,
+    "lo": 0.000453,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.181162,
-    "games": 71,
-    "hi": 0.213779,
-    "lo": 0.148546,
-    "weeks": 5
+    "estimate": 0.17923,
+    "games": 85,
+    "hi": 0.204382,
+    "lo": 0.154077,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": 0.041661,
-    "games": 71,
-    "hi": 0.084446,
-    "lo": -0.001124,
-    "weeks": 5
+    "estimate": 0.032457,
+    "games": 85,
+    "hi": 0.072531,
+    "lo": -0.007617,
+    "weeks": 6
    },
    "contestant": "home_constant",
    "log_loss_diff": {
-    "estimate": 0.096101,
-    "games": 71,
-    "hi": 0.183979,
-    "lo": 0.008224,
-    "weeks": 5
+    "estimate": 0.074457,
+    "games": 85,
+    "hi": 0.16111,
+    "lo": -0.012196,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.023636,
-    "games": 71,
-    "hi": 0.029509,
-    "lo": 0.017763,
-    "weeks": 5
+    "estimate": 0.023566,
+    "games": 85,
+    "hi": 0.02801,
+    "lo": 0.019123,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": -0.000172,
-    "games": 71,
-    "hi": 0.009661,
-    "lo": -0.010004,
-    "weeks": 5
+    "estimate": -0.002164,
+    "games": 85,
+    "hi": 0.006862,
+    "lo": -0.011189,
+    "weeks": 6
    },
    "contestant": "hub",
    "log_loss_diff": {
-    "estimate": 0.000345,
-    "games": 71,
-    "hi": 0.022448,
-    "lo": -0.021759,
-    "weeks": 5
+    "estimate": -0.004611,
+    "games": 85,
+    "hi": 0.016401,
+    "lo": -0.025623,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
@@ -110,7 +113,7 @@
     "lo": -0.099887,
     "weeks": 3
    },
-   "missing": 30,
+   "missing": 45,
    "missing_games": [
     "2026_11_IND_HOU",
     "2026_13_BUF_NE",
@@ -141,9 +144,24 @@
     "2026_14_NYG_SEA",
     "2026_14_PIT_JAX",
     "2026_14_TB_BAL",
-    "2026_14_TEN_DET"
+    "2026_14_TEN_DET",
+    "2026_15_ATL_WAS",
+    "2026_15_CHI_BUF",
+    "2026_15_CIN_CAR",
+    "2026_15_CLE_NYG",
+    "2026_15_DAL_LA",
+    "2026_15_DEN_LV",
+    "2026_15_DET_MIN",
+    "2026_15_IND_TEN",
+    "2026_15_JAX_HOU",
+    "2026_15_MIA_GB",
+    "2026_15_NE_KC",
+    "2026_15_NO_TB",
+    "2026_15_NYJ_ARI",
+    "2026_15_SEA_PHI",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
@@ -168,7 +186,7 @@
     "lo": -0.011938,
     "weeks": 3
    },
-   "missing": 30,
+   "missing": 45,
    "missing_games": [
     "2026_11_IND_HOU",
     "2026_13_BUF_NE",
@@ -199,212 +217,234 @@
     "2026_14_NYG_SEA",
     "2026_14_PIT_JAX",
     "2026_14_TB_BAL",
-    "2026_14_TEN_DET"
+    "2026_14_TEN_DET",
+    "2026_15_ATL_WAS",
+    "2026_15_CHI_BUF",
+    "2026_15_CIN_CAR",
+    "2026_15_CLE_NYG",
+    "2026_15_DAL_LA",
+    "2026_15_DEN_LV",
+    "2026_15_DET_MIN",
+    "2026_15_IND_TEN",
+    "2026_15_JAX_HOU",
+    "2026_15_MIA_GB",
+    "2026_15_NE_KC",
+    "2026_15_NO_TB",
+    "2026_15_NYJ_ARI",
+    "2026_15_SEA_PHI",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.061159,
-    "games": 71,
-    "hi": 0.073186,
-    "lo": 0.049131,
-    "weeks": 5
+    "estimate": 0.058833,
+    "games": 85,
+    "hi": 0.069715,
+    "lo": 0.047952,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": 0.001899,
-    "games": 71,
-    "hi": 0.027051,
-    "lo": -0.023253,
-    "weeks": 5
+    "estimate": 0.003656,
+    "games": 85,
+    "hi": 0.023199,
+    "lo": -0.015887,
+    "weeks": 6
    },
    "contestant": "llm2:blind",
    "log_loss_diff": {
-    "estimate": 0.009457,
-    "games": 71,
-    "hi": 0.067513,
-    "lo": -0.0486,
-    "weeks": 5
+    "estimate": 0.013646,
+    "games": 85,
+    "hi": 0.058835,
+    "lo": -0.031544,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.004567,
-    "games": 71,
-    "hi": 0.005851,
-    "lo": 0.003284,
-    "weeks": 5
+    "estimate": 0.004446,
+    "games": 85,
+    "hi": 0.005465,
+    "lo": 0.003427,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": -0.000108,
-    "games": 71,
-    "hi": 0.003096,
-    "lo": -0.003313,
-    "weeks": 5
+    "estimate": 0.000175,
+    "games": 85,
+    "hi": 0.002704,
+    "lo": -0.002355,
+    "weeks": 6
    },
    "contestant": "llm2:line_aware",
    "log_loss_diff": {
-    "estimate": 7.3e-05,
-    "games": 71,
-    "hi": 0.007715,
-    "lo": -0.007569,
-    "weeks": 5
+    "estimate": 0.000612,
+    "games": 85,
+    "hi": 0.006553,
+    "lo": -0.005329,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.065216,
-    "games": 71,
-    "hi": 0.078237,
-    "lo": 0.052195,
-    "weeks": 5
+    "estimate": 0.06273,
+    "games": 85,
+    "hi": 0.074465,
+    "lo": 0.050995,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": -0.00058,
-    "games": 71,
-    "hi": 0.017507,
-    "lo": -0.018666,
-    "weeks": 5
+    "estimate": 0.002269,
+    "games": 85,
+    "hi": 0.017779,
+    "lo": -0.013241,
+    "weeks": 6
    },
    "contestant": "llm3:blind",
    "log_loss_diff": {
-    "estimate": 0.002675,
-    "games": 71,
-    "hi": 0.041539,
-    "lo": -0.03619,
-    "weeks": 5
+    "estimate": 0.009426,
+    "games": 85,
+    "hi": 0.043549,
+    "lo": -0.024697,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.002026,
-    "games": 71,
-    "hi": 0.002578,
-    "lo": 0.001474,
-    "weeks": 5
+    "estimate": 0.001922,
+    "games": 85,
+    "hi": 0.002417,
+    "lo": 0.001427,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": -0.000337,
-    "games": 71,
-    "hi": 0.001027,
-    "lo": -0.001702,
-    "weeks": 5
+    "estimate": -0.000185,
+    "games": 85,
+    "hi": 0.000919,
+    "lo": -0.001288,
+    "weeks": 6
    },
    "contestant": "llm3:line_aware",
    "log_loss_diff": {
-    "estimate": -0.00069,
-    "games": 71,
-    "hi": 0.002599,
-    "lo": -0.003978,
-    "weeks": 5
+    "estimate": -0.000346,
+    "games": 85,
+    "hi": 0.002292,
+    "lo": -0.002984,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.0109,
-    "games": 71,
-    "hi": 0.014768,
-    "lo": 0.007031,
-    "weeks": 5
+    "estimate": 0.01095,
+    "games": 85,
+    "hi": 0.013877,
+    "lo": 0.008023,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": 0.001381,
-    "games": 71,
-    "hi": 0.01132,
-    "lo": -0.008558,
-    "weeks": 5
+    "estimate": 0.00252,
+    "games": 85,
+    "hi": 0.010583,
+    "lo": -0.005544,
+    "weeks": 6
    },
    "contestant": "llm4+retrieval:line_aware",
    "log_loss_diff": {
-    "estimate": 0.006542,
-    "games": 71,
-    "hi": 0.03749,
-    "lo": -0.024405,
-    "weeks": 5
+    "estimate": 0.008778,
+    "games": 85,
+    "hi": 0.032869,
+    "lo": -0.015313,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.057969,
-    "games": 71,
-    "hi": 0.067653,
-    "lo": 0.048286,
-    "weeks": 5
+    "estimate": 0.059917,
+    "games": 85,
+    "hi": 0.068787,
+    "lo": 0.051048,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": 0.000283,
-    "games": 71,
-    "hi": 0.025423,
-    "lo": -0.024858,
-    "weeks": 5
+    "estimate": 0.004808,
+    "games": 85,
+    "hi": 0.027092,
+    "lo": -0.017475,
+    "weeks": 6
    },
    "contestant": "llm4:blind",
    "log_loss_diff": {
-    "estimate": 0.002511,
-    "games": 71,
-    "hi": 0.066862,
-    "lo": -0.06184,
-    "weeks": 5
+    "estimate": 0.015227,
+    "games": 85,
+    "hi": 0.073837,
+    "lo": -0.043382,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   },
   {
    "abs_gap": {
-    "estimate": 0.004212,
-    "games": 71,
-    "hi": 0.005098,
-    "lo": 0.003325,
-    "weeks": 5
+    "estimate": 0.004154,
+    "games": 85,
+    "hi": 0.00484,
+    "lo": 0.003467,
+    "weeks": 6
    },
    "brier_diff": {
-    "estimate": -0.000219,
-    "games": 71,
-    "hi": 0.00212,
-    "lo": -0.002559,
-    "weeks": 5
+    "estimate": 0.000357,
+    "games": 85,
+    "hi": 0.002664,
+    "lo": -0.00195,
+    "weeks": 6
    },
    "contestant": "llm4:line_aware",
    "log_loss_diff": {
-    "estimate": -0.00047,
-    "games": 71,
-    "hi": 0.004919,
-    "lo": -0.00586,
-    "weeks": 5
+    "estimate": 0.000813,
+    "games": 85,
+    "hi": 0.006055,
+    "lo": -0.004429,
+    "weeks": 6
    },
-   "missing": 1,
+   "missing": 2,
    "missing_games": [
-    "2026_11_IND_HOU"
+    "2026_11_IND_HOU",
+    "2026_15_SF_LAC"
    ],
-   "scorable": 72
+   "scorable": 87
   }
  ],
  "first_scored_week": 10,
@@ -432,7 +472,10 @@
   "20261207T144021Z-e97e568ed1a2",
   "20261210T144022Z-0e782af90ac4",
   "20261213T144026Z-3940246b3392",
-  "20261214T144023Z-d3db57c3b172"
+  "20261214T144023Z-d3db57c3b172",
+  "20261219T144026Z-6b7281c70d40",
+  "20261220T154025Z-ac83c341e79e",
+  "20261221T154027Z-ab5832c612d7"
  ],
  "missing_games": [
   {
@@ -684,6 +727,136 @@
    ],
    "game_id": "2026_14_TEN_DET",
    "week": 14
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_ATL_WAS",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_CHI_BUF",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_CIN_CAR",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_CLE_NYG",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_DAL_LA",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_DEN_LV",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_DET_MIN",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_IND_TEN",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_JAX_HOU",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_MIA_GB",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_NE_KC",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_NO_TB",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_NYJ_ARI",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "llm1:blind",
+    "llm1:line_aware"
+   ],
+   "game_id": "2026_15_SEA_PHI",
+   "week": 15
+  },
+  {
+   "contestants": [
+    "coin_flip",
+    "home_constant",
+    "hub",
+    "llm1:blind",
+    "llm1:line_aware",
+    "llm2:blind",
+    "llm2:line_aware",
+    "llm3:blind",
+    "llm3:line_aware",
+    "llm4+retrieval:line_aware",
+    "llm4:blind",
+    "llm4:line_aware"
+   ],
+   "game_id": "2026_15_SF_LAC",
+   "week": 15
   }
  ],
  "packet_refused": 0,
@@ -692,8 +865,9 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "season": 2026,
- "through_week": 14
+ "through_week": 15
 }
