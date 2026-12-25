@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-25T21:02:14.077137+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_BUF_DEN",
+   "home_win_prob": 0.39215686274509803,
+   "kickoff": "2026-12-25T21:30:00+00:00",
+   "lead_minutes": 27.76538105
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "9db75dff1f74f76bb59b530c24828e39949709976a0caeea274533af1458cfe8",
+ "remaining": 378,
+ "snapshot_id": "20261225T210214Z-9db75dff1f74",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 28
+}
