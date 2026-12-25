@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-25T17:36:29.365981+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_GB_CHI",
+   "home_win_prob": 0.6200980392156863,
+   "kickoff": "2026-12-25T18:00:00+00:00",
+   "lead_minutes": 23.510566983333334
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "ab98e1bc2f8fc15db0b4b0ee572ad6bf3ce90f30ee5010eab4381edd7bf49cfa",
+ "remaining": 382,
+ "snapshot_id": "20261225T173629Z-ab98e1bc2f8f",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 30
+}
