@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-26T21:02:53.094089+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_CIN_IND",
+   "home_win_prob": 0.20683760683760685,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "lead_minutes": 27.115098516666666
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "d652abedd0e5a7671c00d72296ebca1a2cc2fe6a501b26d11da91cb8f954465a",
+ "remaining": 369,
+ "snapshot_id": "20261226T210253Z-d652abedd0e5",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 27
+}
