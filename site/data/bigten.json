@@ -1,7 +1,7 @@
 {
   "name": "bigten",
   "source": "hub.fetch.bigten",
-  "generated_at": "2026-12-26T07:31:46+00:00",
+  "generated_at": "2026-12-26T19:16:04+00:00",
   "shape": "summary",
   "season": 2026,
   "week": null,
@@ -28,9 +28,8 @@
     "why": "nothing was captured: week 17 counted from 2026-09-01 is past the 15-week regular season, and the postseason is a seasonType rather than a week number"
   },
   "missed": {
-    "count": 36,
+    "count": 37,
     "deadlines": [
-      "2026-10-03T0130Z",
       "2026-10-03T1500Z",
       "2026-10-03T2100Z",
       "2026-10-04T0130Z",
@@ -49,7 +48,8 @@
       "2026-12-23T0130Z",
       "2026-12-24T0130Z",
       "2026-12-25T0130Z",
-      "2026-12-26T0130Z"
+      "2026-12-26T0130Z",
+      "2026-12-26T1500Z"
     ]
   },
   "archive_rows": 130,
