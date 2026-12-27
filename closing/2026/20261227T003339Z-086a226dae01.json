@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-27T00:33:39.078748+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_WAS_MIN",
+   "home_win_prob": 0.7400000000000001,
+   "kickoff": "2026-12-27T01:00:00+00:00",
+   "lead_minutes": 26.348687533333337
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "086a226dae015d8fe8b57936bc69b779adcd86f022f93ff69f138f245d8842e4",
+ "remaining": 365,
+ "snapshot_id": "20261227T003339Z-086a226dae01",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 25
+}
