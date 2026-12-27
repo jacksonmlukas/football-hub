@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-27T20:36:20.518202+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_TEN_LV",
+   "home_win_prob": 0.5655526992287918,
+   "kickoff": "2026-12-27T21:05:00+00:00",
+   "lead_minutes": 28.658029966666668
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "c9cee04a36fd6363a6badd82559cf1eb0916812b1c04268d67a56f811da629bc",
+ "remaining": 356,
+ "snapshot_id": "20261227T203620Z-c9cee04a36fd",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 9
+}
