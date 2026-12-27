@@ -1,0 +1,25 @@
+{
+ "captured_at": "2026-12-27T20:56:00.383268+00:00",
+ "closes": [
+  {
+   "books": 9,
+   "game_id": "2026_16_SF_KC",
+   "home_win_prob": 0.46373056994818657,
+   "kickoff": "2026-12-27T21:25:00+00:00",
+   "lead_minutes": 28.993612199999998
+  },
+  {
+   "books": 9,
+   "game_id": "2026_16_TEN_LV",
+   "home_win_prob": 0.5652173913043478,
+   "kickoff": "2026-12-27T21:05:00+00:00",
+   "lead_minutes": 8.9936122
+  }
+ ],
+ "job": "closing",
+ "raw_sha256": "156d51785d57ab2a3ef52be2f1f1491a446eb3f5472795f18e9e5c2fec09866d",
+ "remaining": 352,
+ "snapshot_id": "20261227T205600Z-156d51785d57",
+ "source": "the-odds-api v4 /sports/americanfootball_nfl/odds",
+ "unmatched": 8
+}
