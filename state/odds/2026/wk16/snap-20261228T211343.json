@@ -1,0 +1,21 @@
+{
+ "captured_at": "2026-12-28T21:13:43.568926",
+ "rows": [
+  {
+   "captured_at": "2026-12-28T21:13:43.568926",
+   "close_spread": 7.0,
+   "close_total": 50.5,
+   "game_id": "2026_16_NYG_DET",
+   "ml_away_price": 260.0,
+   "ml_home_price": -322.0,
+   "ml_home_prob": 0.7328244274809161,
+   "polls_unmoved": 1,
+   "spread_price": -109.99999999999999,
+   "spread_price_away": -110.0,
+   "total_price": -109.99999999999999,
+   "unmoved_since": "2026-12-28T21:13:43.568926"
+  }
+ ],
+ "season": 2026,
+ "week": 16
+}
